@@ -1,0 +1,7 @@
+seed,max_norm,status,completed_epochs,optimizer_updates,validation_cross_entropy,validation_error_percent,validation_num_predicted_classes,failure
+2025,3.0,interrupted,3,528,4.60528740234375,99.0,1,
+2025,disabled,failed,0,22,,,,"Nonfinite training loss at epoch 1, batch 22"
+3025,3.0,interrupted,3,528,4.605266015625,99.0,1,
+3025,disabled,failed,0,21,,,,"Nonfinite training loss at epoch 1, batch 21"
+4025,3.0,interrupted,3,528,4.605312744140625,99.0,1,
+4025,disabled,failed,0,21,,,,"Nonfinite training loss at epoch 1, batch 21"

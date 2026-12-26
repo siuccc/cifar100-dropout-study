@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "team14-dropout-cifar100"
+version = "0.1.0"
+description = "Reproducible CIFAR-100 adaptations of Dropout Figure 9 and paired placement experiments"
+requires-python = ">=3.9"
+dependencies = ["torch==2.8.0", "numpy>=1.23,<3"]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7,<4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

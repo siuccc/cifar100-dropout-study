@@ -1,0 +1,165 @@
+{
+  "record_type": "executed_run",
+  "pipeline": "presentation_compact_v3",
+  "panel": "a",
+  "keep_probability": 0.3,
+  "placement": "all",
+  "seed": 2026,
+  "run_kind": "formal",
+  "protocol_hash": "f688d446da547d30498d2049b836234391473efae245d907c4d1041ee6fc834b",
+  "resolved_config_hash": "0fb811fd356381a74b1323a1450e1d82ab60eac45b136a6f6282497c2866cc36",
+  "parameter_count": 14891108,
+  "config": {
+    "common": {
+      "pipeline": "presentation_compact_v3",
+      "dataset": "cifar100",
+      "split_seed": 4163,
+      "train_n": 45000,
+      "validation_n": 5000,
+      "test_n": 10000,
+      "normalization": "training_only_channel_mean_std",
+      "augmentation": false,
+      "epochs": 300,
+      "batch_size": 256,
+      "lr_start": 0.003,
+      "lr_end": 0.001,
+      "schedule": "cosine_epoch_1_to_final",
+      "momentum": 0.9,
+      "weight_decay": 0.0,
+      "max_norm": 3.0,
+      "max_norm_scope": "hidden_incoming_weights",
+      "checkpoint_selection": "final_epoch",
+      "width_divisor": 1,
+      "panel_a_widths": [
+        2048,
+        2048,
+        2048
+      ],
+      "panel_b_expected_widths": [
+        256,
+        256,
+        512
+      ],
+      "extension_widths": [
+        512,
+        512,
+        512
+      ],
+      "retention_grid": [
+        0.1,
+        0.3,
+        0.5,
+        0.7,
+        1.0
+      ],
+      "formal_seeds": [
+        2026,
+        2027,
+        2028
+      ],
+      "pilot_seed": 2025,
+      "initialization": "kaiming_hidden_xavier_output_common_downstream_scale",
+      "downstream_initial_scale": 0.32,
+      "bias_initialization": "zeros",
+      "monitoring_train_per_class": 20,
+      "monitoring_validation_per_class": 10,
+      "monitoring_seed": 4164,
+      "evaluation_batch_size": 2048,
+      "shuffle_seed_offset": 1,
+      "dropout_seed_offset": 2
+    },
+    "panel": "a",
+    "keep_probability": 0.3,
+    "placement": "all",
+    "dropout_layers": [
+      0,
+      1,
+      2
+    ],
+    "hidden_widths": [
+      2048,
+      2048,
+      2048
+    ],
+    "seed": 2026,
+    "run_kind": "formal",
+    "run_id": "a_p0.3_all_seed2026",
+    "protocol_hash": "f688d446da547d30498d2049b836234391473efae245d907c4d1041ee6fc834b",
+    "parameter_count": 14891108,
+    "resolved_config_hash": "0fb811fd356381a74b1323a1450e1d82ab60eac45b136a6f6282497c2866cc36"
+  },
+  "data_identity": {
+    "archive_md5": "03b5dce01913d631647c71ecec9e9cb8",
+    "synthetic": false,
+    "split_sha256": "1e6589521433b412b9786239b25c2ed80030f64cc20d2423065890ea0ca2f015",
+    "normalization_sha256": "dcf4f30134b62b9199ebd2ebc62296cad803a3ed392e074cc1f63fd8b29caafe",
+    "channel_mean": [
+      0.5071154958129086,
+      0.4868516506672114,
+      0.44121731983592033
+    ],
+    "channel_std": [
+      0.2673648102729416,
+      0.25655712225561844,
+      0.27632816518884107
+    ],
+    "monitor_indices_sha256": "bacf25e1108e4e53e24cfdd556eaadf45fd413c1f18d97ae74dcb2583c82aec8",
+    "train_n": 45000,
+    "validation_n": 5000,
+    "test_records_parsed": false
+  },
+  "runtime": {
+    "device": "cuda",
+    "torch_version": "2.8.0+cu126",
+    "threads": 4,
+    "source_sha256": "4cb600ca31d64466faf5fd0e6d8eae5da7b237f8f5c45dae936bded9b53a0cb1",
+    "deterministic_algorithms": true,
+    "cuda_version": "12.6",
+    "gpu_name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+    "gpu_capability": [
+      8,
+      9
+    ],
+    "float32_matmul_precision": "highest",
+    "cublas_workspace": ":4096:8",
+    "cudnn_tf32": false,
+    "checkpoint_every": 10
+  },
+  "synthetic": false,
+  "completed_epochs": 300,
+  "optimizer_updates": 52800,
+  "initial_model_state_sha256": "da20759220173648f57e75d2df81e6d07fc1f84d7dffa51ca566479897c5b8d6",
+  "minibatch_order_sha256": "19546ebfc636bfa028dfd31063923828f2d51bfcba0483354aed30f44adc41c5",
+  "timing": {
+    "total_seconds": 259.70794690000184,
+    "training_monitor_seconds": 251.7496401999233
+  },
+  "test": {
+    "n": 10000,
+    "incorrect": 6902,
+    "error_percent": 69.02,
+    "accuracy_percent": 30.979999999999997,
+    "cross_entropy": 2.8681888671875,
+    "num_predicted_classes": 100
+  },
+  "status": "completed",
+  "selected_epoch": 300,
+  "train": {
+    "n": 45000,
+    "incorrect": 16222,
+    "error_percent": 36.04888888888889,
+    "accuracy_percent": 63.95111111111112,
+    "cross_entropy": 1.524002218967014,
+    "num_predicted_classes": 100
+  },
+  "validation": {
+    "n": 5000,
+    "incorrect": 3433,
+    "error_percent": 68.66,
+    "accuracy_percent": 31.34,
+    "cross_entropy": 2.84647978515625,
+    "num_predicted_classes": 100
+  },
+  "selection_metric": "fixed final epoch, no test-based selection",
+  "completed_utc": "2026-11-30T19:34:45.411427+00:00"
+}

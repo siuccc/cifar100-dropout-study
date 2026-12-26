@@ -1,0 +1,58 @@
+{
+  "pipeline": "presentation_compact_v3",
+  "dataset": "cifar100",
+  "split_seed": 4163,
+  "train_n": 45000,
+  "validation_n": 5000,
+  "test_n": 10000,
+  "normalization": "training_only_channel_mean_std",
+  "augmentation": false,
+  "epochs": 300,
+  "batch_size": 256,
+  "lr_start": 0.003,
+  "lr_end": 0.001,
+  "schedule": "cosine_epoch_1_to_final",
+  "momentum": 0.9,
+  "weight_decay": 0.0,
+  "max_norm": 3.0,
+  "max_norm_scope": "hidden_incoming_weights",
+  "checkpoint_selection": "final_epoch",
+  "width_divisor": 1,
+  "panel_a_widths": [
+    2048,
+    2048,
+    2048
+  ],
+  "panel_b_expected_widths": [
+    256,
+    256,
+    512
+  ],
+  "extension_widths": [
+    512,
+    512,
+    512
+  ],
+  "retention_grid": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    1.0
+  ],
+  "formal_seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "pilot_seed": 2025,
+  "initialization": "kaiming_hidden_xavier_output_common_downstream_scale",
+  "downstream_initial_scale": 0.32,
+  "bias_initialization": "zeros",
+  "monitoring_train_per_class": 20,
+  "monitoring_validation_per_class": 10,
+  "monitoring_seed": 4164,
+  "evaluation_batch_size": 2048,
+  "shuffle_seed_offset": 1,
+  "dropout_seed_offset": 2
+}

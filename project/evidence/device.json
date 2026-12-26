@@ -1,0 +1,10 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "vram_gib": 15.99,
+  "torch": "2.8.0+cu126",
+  "cuda": "12.6",
+  "python": "3.11.9",
+  "os": "Windows",
+  "calculation": "passed"
+}

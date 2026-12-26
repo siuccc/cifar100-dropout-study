@@ -1,0 +1,20 @@
+{
+  "logical_run_id": "extension_p0.5_none_seed2026",
+  "logical_resolved_config_hash": "0e37ce1e314258a4c427db9cdb3f93d5d0601fa030eb90837e67867fb72dc53e",
+  "evidence_origin": "new_original_width_run",
+  "source_run": "extension_p0.5_none_seed2026",
+  "source_resolved_config_hash": "0e37ce1e314258a4c427db9cdb3f93d5d0601fa030eb90837e67867fb72dc53e",
+  "source_protocol_hash": "f688d446da547d30498d2049b836234391473efae245d907c4d1041ee6fc834b",
+  "training_engine_sha256": "4cb600ca31d64466faf5fd0e6d8eae5da7b237f8f5c45dae936bded9b53a0cb1",
+  "final_weights_sha256": "e8066966cc67b7231917a6f255ef5bf69ba72f839c8fe62461f491006278ad29",
+  "independently_reloaded_mistakes": {
+    "train": 7,
+    "validation": 3821,
+    "test": 7575
+  },
+  "actual_widths": [
+    512,
+    512,
+    512
+  ]
+}

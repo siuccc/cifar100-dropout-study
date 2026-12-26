@@ -1,0 +1,17 @@
+{
+  "device": "cuda",
+  "torch_version": "2.8.0+cu126",
+  "threads": 4,
+  "source_sha256": "4cb600ca31d64466faf5fd0e6d8eae5da7b237f8f5c45dae936bded9b53a0cb1",
+  "deterministic_algorithms": true,
+  "cuda_version": "12.6",
+  "gpu_name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "gpu_capability": [
+    8,
+    9
+  ],
+  "float32_matmul_precision": "highest",
+  "cublas_workspace": ":4096:8",
+  "cudnn_tf32": false,
+  "protocol_sha256": "f688d446da547d30498d2049b836234391473efae245d907c4d1041ee6fc834b"
+}

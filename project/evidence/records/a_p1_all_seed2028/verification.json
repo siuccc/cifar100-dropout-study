@@ -1,0 +1,20 @@
+{
+  "logical_run_id": "a_p1_all_seed2028",
+  "logical_resolved_config_hash": "2b7f8e775e48f2201fbc228ada9777c2e59d5d3620724cdd3c2de4a56eeb9cec",
+  "evidence_origin": "new_original_width_run",
+  "source_run": "a_p1_all_seed2028",
+  "source_resolved_config_hash": "2b7f8e775e48f2201fbc228ada9777c2e59d5d3620724cdd3c2de4a56eeb9cec",
+  "source_protocol_hash": "f688d446da547d30498d2049b836234391473efae245d907c4d1041ee6fc834b",
+  "training_engine_sha256": "4cb600ca31d64466faf5fd0e6d8eae5da7b237f8f5c45dae936bded9b53a0cb1",
+  "final_weights_sha256": "6fb72bda19e9df4264df97d649abd716f344c85e9b3be56354e286a1fc6d3da5",
+  "independently_reloaded_mistakes": {
+    "train": 6,
+    "validation": 3691,
+    "test": 7404
+  },
+  "actual_widths": [
+    2048,
+    2048,
+    2048
+  ]
+}

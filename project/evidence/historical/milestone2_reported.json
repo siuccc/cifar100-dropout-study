@@ -1,0 +1,51 @@
+{
+  "record_type": "reported_only",
+  "verification_status": "unverified_source_document_claims",
+  "eligible_for_formal_summary": false,
+  "dataset": "cifar100",
+  "source_document": "Team14_Milestone_2_CIFAR100_Final.pdf",
+  "provenance_note": "Transcribed from the supplied milestone PDF. Its original CIFAR-100 execution script, raw logs, split record and model weights were not supplied with this repository preparation. These numbers are preserved as reported claims, not independently verified executions of this repository.",
+  "run_kind_as_reported": "pilot",
+  "seed_as_reported": 2025,
+  "first_run_as_reported": {
+    "panel": "b",
+    "keep_probability": 0.5,
+    "hidden_widths": [512, 512, 1024],
+    "parameter_count": 2463844,
+    "completed_epochs": 100,
+    "selected_epoch": 98,
+    "optimizer_updates": 8800,
+    "train": {"n": 45000, "incorrect": 28482, "error_percent_rounded": 63.29},
+    "validation": {"n": 5000, "incorrect": 3860, "error_percent_rounded": 77.20},
+    "test": {"n": 10000, "incorrect": 7716, "error_percent_rounded": 77.16},
+    "epoch20_validation": {"cross_entropy_rounded": 3.694, "error_percent_rounded": 84.16},
+    "selected_validation_cross_entropy_rounded": 3.261,
+    "timing_seconds_rounded": 27.7,
+    "timing_scope_as_reported": "training, checkpointing and evaluation after data loading",
+    "environment_as_reported": {"torch_version": "2.4.1", "backend": "DirectML", "device": "RTX 4090 Laptop GPU"},
+    "environment_verified": false,
+    "checkpoint_reload_claim_verified": false
+  },
+  "figure9_points_as_reported": [
+    {"panel": "a", "keep_probability": 0.1, "status_as_reported": "completed", "train_error_percent": 99.00, "test_error_percent": 99.00},
+    {"panel": "a", "keep_probability": 0.3, "status_as_reported": "completed", "train_error_percent": 99.00, "test_error_percent": 99.00},
+    {"panel": "a", "keep_probability": 0.5, "status_as_reported": "completed", "train_error_percent": 32.01, "test_error_percent": 70.54},
+    {"panel": "a", "keep_probability": 0.7, "status_as_reported": "completed", "train_error_percent": 51.41, "test_error_percent": 72.73},
+    {"panel": "a", "keep_probability": 1.0, "status_as_reported": "completed", "train_error_percent": 63.55, "test_error_percent": 77.22},
+    {"panel": "b", "keep_probability": 0.1, "status_as_reported": "failed", "last_epoch_as_reported": 1, "reason_as_reported": "nonfinite validation loss after first epoch", "train_error_percent": null, "test_error_percent": null},
+    {"panel": "b", "keep_probability": 0.3, "status_as_reported": "completed", "train_error_percent": 93.40, "test_error_percent": 93.87},
+    {"panel": "b", "keep_probability": 0.5, "status_as_reported": "completed", "train_error_percent": 63.29, "test_error_percent": 77.16},
+    {"panel": "b", "keep_probability": 0.7, "status_as_reported": "completed", "train_error_percent": 44.36, "test_error_percent": 73.53},
+    {"panel": "b", "keep_probability": 1.0, "status_as_reported": "completed", "train_error_percent": 70.32, "test_error_percent": 78.97}
+  ],
+  "placement_points_as_reported": [
+    {"placement": "first", "hidden_widths": [512, 512, 512], "keep_probability": 0.5, "selected_epoch": 23, "train_error_percent": 58.98, "test_error_percent": 75.60},
+    {"placement": "last", "hidden_widths": [512, 512, 512], "keep_probability": 0.5, "selected_epoch": 11, "train_error_percent": 61.72, "test_error_percent": 76.83}
+  ],
+  "paired_difference_derived_from_reported_values": {
+    "last_minus_first_percentage_points": 1.23,
+    "independent_verification": false
+  },
+  "next_run_stated_in_document": {"panel": "b", "keep_probability": 0.1, "seed": 2025, "lr_start": 0.01, "epochs": 100, "evaluate_test": false},
+  "comparison_limit": "The paper's approximately 1.2 percent reference is MNIST, not CIFAR-100. A cross-dataset absolute error gap is not an estimate of the effect of dropout."
+}

@@ -1,0 +1,20 @@
+{
+  "archive_md5": "03b5dce01913d631647c71ecec9e9cb8",
+  "synthetic": false,
+  "split_sha256": "1e6589521433b412b9786239b25c2ed80030f64cc20d2423065890ea0ca2f015",
+  "normalization_sha256": "dcf4f30134b62b9199ebd2ebc62296cad803a3ed392e074cc1f63fd8b29caafe",
+  "channel_mean": [
+    0.5071154958129086,
+    0.4868516506672114,
+    0.44121731983592033
+  ],
+  "channel_std": [
+    0.2673648102729416,
+    0.25655712225561844,
+    0.27632816518884107
+  ],
+  "monitor_indices_sha256": "bacf25e1108e4e53e24cfdd556eaadf45fd413c1f18d97ae74dcb2583c82aec8",
+  "train_n": 45000,
+  "validation_n": 5000,
+  "test_records_parsed": false
+}
